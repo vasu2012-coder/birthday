@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎂 Happy Birthday Bhaiya! 🎂</title>
+    <meta name="description" content="A special birthday surprise for the best brother ever!">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Outfit:wght@300;400;600;700;800&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- SCENE 0: Entrance - Click to Open -->
+    <section id="scene-entrance" class="scene active">
+        <div class="stars-bg" id="stars-entrance"></div>
+        <div class="envelope-wrapper" id="envelope-wrapper">
+            <div class="envelope" id="envelope">
+                <div class="envelope-flap"></div>
+                <div class="envelope-body">
+                    <div class="envelope-letter">
+                        <span class="letter-heart">❤️</span>
+                    </div>
+                </div>
+            </div>
+            <p class="tap-text">✨ Tap to open ✨</p>
+        </div>
+    </section>
+
+    <!-- SCENE 1: Birthday Wish with Cake -->
+    <section id="scene-wish" class="scene">
+        <div class="stars-bg" id="stars-wish"></div>
+        <canvas id="fireworks-canvas"></canvas>
+        <div class="wish-content">
+            <h1 class="wish-title" id="wish-title">Happy Birthday</h1>
+            <p class="wish-subtitle" id="wish-subtitle">Bhaiya! 🎉</p>
+            <div class="cake-container" id="cake-container">
+                <div class="cake">
+                    <div class="candles-row" id="candles-row"></div>
+                    <div class="cake-layer cake-top">
+                        <div class="drip drip-1"></div>
+                        <div class="drip drip-2"></div>
+                        <div class="drip drip-3"></div>
+                        <div class="drip drip-4"></div>
+                        <div class="drip drip-5"></div>
+                    </div>
+                    <div class="cake-layer cake-middle"></div>
+                    <div class="cake-layer cake-bottom"></div>
+                    <div class="cake-plate"></div>
+                </div>
+                <p class="blow-text" id="blow-text">🌬️ Click the candles to blow them out!</p>
+            </div>
+            <button class="btn-next" id="btn-to-memories" style="display:none;">
+                See Our Memories Together →
+            </button>
+        </div>
+    </section>
+
+    <!-- SCENE 2: Photo Memories -->
+    <section id="scene-memories" class="scene">
+        <div class="stars-bg" id="stars-memories"></div>
+        <div class="memories-content">
+            <h2 class="memories-title">Our Journey Together</h2>
+            <p class="memories-subtitle">Through the years, through it all 💛</p>
+            <div class="photo-gallery" id="photo-gallery">
+                <div class="photo-card" data-index="0" style="--delay: 0.1s;">
+                    <div class="photo-frame">
+                        <img src="Screenshot_2024-06-25-20-42-12-61.png" alt="Childhood memory">
+                    </div>
+                    <p class="photo-caption">Where it all began 👶</p>
+                </div>
+                <div class="photo-card" data-index="1" style="--delay: 0.3s;">
+                    <div class="photo-frame">
+                        <img src="IMG-20250329-WA0025.jpeg" alt="Growing up together">
+                    </div>
+                    <p class="photo-caption">The OG duo 😎</p>
+                </div>
+                <div class="photo-card" data-index="2" style="--delay: 0.5s;">
+                    <div class="photo-frame">
+                        <img src="20201203_222134.jpg" alt="Adventures together">
+                    </div>
+                    <p class="photo-caption">Late night vibes 🌙</p>
+                </div>
+                <div class="photo-card" data-index="3" style="--delay: 0.7s;">
+                    <div class="photo-frame">
+                        <img src="28ffece7-8cf5-4465-8849-c933d7787c02.jpg" alt="Selfie together">
+                    </div>
+                    <p class="photo-caption">Adventure buddies 🏔️</p>
+                </div>
+                <div class="photo-card" data-index="4" style="--delay: 0.9s;">
+                    <div class="photo-frame">
+                        <img src="IMG-20250310-WA0022.jpg" alt="At the temple">
+                    </div>
+                    <p class="photo-caption">Blessed together 🙏</p>
+                </div>
+            </div>
+            <button class="btn-next" id="btn-to-letter">Read Your Letter →</button>
+        </div>
+    </section>
+
+    <!-- SCENE 3: Personal Letter -->
+    <section id="scene-letter" class="scene">
+        <div class="stars-bg" id="stars-letter"></div>
+        <div class="letter-content">
+            <div class="letter-paper" id="letter-paper">
+                <div class="letter-decoration top-left">✦</div>
+                <div class="letter-decoration top-right">✦</div>
+                <div class="letter-decoration bottom-left">✦</div>
+                <div class="letter-decoration bottom-right">✦</div>
+                <h2 class="letter-heading">Dear Bhaiya,</h2>
+                <div class="letter-body" id="letter-body">
+                    <p>Happy Birthday to the most amazing brother in the world! 🎂</p>
+                    <p>From those childhood days of fighting over the TV remote to now being each other's biggest supporters — our journey has been nothing short of incredible.</p>
+                    <p>You've been my protector, my guide, my first best friend, and the one person who always has my back no matter what. Every memory with you is a treasure I hold close to my heart.</p>
+                    <p>Thank you for being the kind of brother everyone wishes they had. Thank you for every sacrifice, every lesson, every laugh, and every moment you've made special just by being there.</p>
+                    <p>On your special day, I wish you all the happiness, success, and love that you truly deserve. May this year bring you everything you've been dreaming of and so much more! 🌟</p>
+                    <p class="letter-signature">With all my love,<br><span class="signature-name">Your Chota Bhai ❤️</span></p>
+                </div>
+            </div>
+            <button class="btn-final" id="btn-celebrate">🎉 Let's Celebrate! 🎉</button>
+        </div>
+    </section>
+
+    <!-- SCENE 4: Final Celebration -->
+    <section id="scene-final" class="scene">
+        <canvas id="confetti-canvas"></canvas>
+        <div class="final-content">
+            <div class="final-badge">
+                <div class="badge-ring"></div>
+                <div class="badge-inner">
+                    <span class="badge-date">26</span>
+                    <span class="badge-month">JUNE</span>
+                </div>
+            </div>
+            <h1 class="final-title" id="final-title">Happy Birthday!</h1>
+            <p class="final-subtitle">🎂 To the world's best Bhaiya 🎂</p>
+            <div class="final-emojis" id="final-emojis">
+                <span>🎈</span><span>🎁</span><span>🎊</span><span>🥳</span><span>🎆</span><span>💖</span><span>🎂</span><span>🎉</span>
+            </div>
+            <p class="final-wish">May all your dreams come true! 🌟</p>
+            <button class="btn-replay" id="btn-replay">↻ Replay</button>
+        </div>
+    </section>
+
+    <!-- Floating elements container -->
+    <div id="floating-elements"></div>
+
+    <!-- Audio -->
+    <button id="music-toggle" class="music-toggle" title="Toggle Music">🎵</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
